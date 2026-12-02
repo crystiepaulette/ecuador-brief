@@ -1,0 +1,17 @@
+[
+  {
+    "type": "bars",
+    "title": "Prefecturas ganadas por fuerza política (resultados preliminares, 29/11/2026)",
+    "source": "Primicias, 30/11/2026, clasificación del medio con datos preliminares del CNE",
+    "unit": "prefecturas",
+    "after": "Guayaquil se define acta por acta",
+    "data": [
+      {"label": "ADN", "value": 7},
+      {"label": "Movimientos locales", "value": 5},
+      {"label": "Pachakutik", "value": 3},
+      {"label": "Correísmo con otras siglas", "value": 3},
+      {"label": "PSC", "value": 2},
+      {"label": "Otros (UP, Futuro, alianza UP–PID–ID)", "value": 3}
+    ]
+  }
+]
