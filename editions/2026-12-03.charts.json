@@ -1,0 +1,14 @@
+[
+  {
+    "type": "bars",
+    "title": "CPCCS: más de la mitad de los votos fueron nulos o blancos (97,06 % de actas, 30/11/2026)",
+    "source": "MOE/OEA, informe preliminar del 02/12/2026, con datos del CNE al 30/11/2026, 18:00; votos válidos: cálculo propio (100 − nulos − blancos)",
+    "unit": "% de los votos escrutados",
+    "after": "La OEA: jornada normal",
+    "data": [
+      {"label": "Votos válidos (cálculo propio)", "value": 47.32, "display": "47,32 %"},
+      {"label": "Nulos", "value": 27.75, "display": "27,75 %"},
+      {"label": "Blancos", "value": 24.93, "display": "24,93 %"}
+    ]
+  }
+]
