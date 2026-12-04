@@ -1,0 +1,14 @@
+[
+  {
+    "type": "bars",
+    "title": "Diferencias mínimas en el Guayas: votos entre el primero y el segundo",
+    "source": "El Comercio (Durán y Daule, 03/12/2026) y EFE (Guayaquil, 03/12/2026), con datos del CNE al 100 % de actas procesadas; sin proclamación",
+    "unit": "votos",
+    "after": "Durán y Daule, por un puñado de votos",
+    "data": [
+      { "label": "Guayaquil", "value": 3937, "display": "3.937" },
+      { "label": "Daule", "value": 364, "display": "364" },
+      { "label": "Durán", "value": 106, "display": "106" }
+    ]
+  }
+]
