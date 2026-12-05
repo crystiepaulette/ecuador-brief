@@ -1,0 +1,15 @@
+[
+  {
+    "type": "line",
+    "title": "Riesgo país de Ecuador antes y después de las elecciones",
+    "source": "El Diario (04/12/2026), con datos del Banco Central del Ecuador",
+    "unit": "puntos básicos",
+    "after": "El riesgo país baja a 571 puntos",
+    "data": [
+      { "label": "26 nov", "value": 643.83, "display": "643,83" },
+      { "label": "29 nov", "value": 602.22, "display": "602,22" },
+      { "label": "30 nov", "value": 587.25, "display": "587,25" },
+      { "label": "2 dic", "value": 571.04, "display": "571,04" }
+    ]
+  }
+]
