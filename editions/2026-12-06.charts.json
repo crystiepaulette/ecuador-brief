@@ -1,0 +1,17 @@
+[
+  {
+    "type": "line",
+    "title": "Personas impactadas por las lluvias de El Niño, según los informes de situación de la SNGR",
+    "source": "SNGR, SitRep n.º 122 a 127 (3 al 5 de diciembre de 2026); incluye ajustes metodológicos EVIN",
+    "unit": "personas",
+    "after": "El Niño: San Vicente",
+    "data": [
+      { "label": "3 dic 10:00", "value": 150658, "display": "150.658" },
+      { "label": "3 dic 15:00", "value": 151161, "display": "151.161" },
+      { "label": "4 dic 10:00", "value": 154824, "display": "154.824" },
+      { "label": "4 dic 15:00", "value": 155560, "display": "155.560" },
+      { "label": "5 dic 13:11", "value": 165492, "display": "165.492" },
+      { "label": "5 dic 18:20", "value": 165655, "display": "165.655" }
+    ]
+  }
+]
