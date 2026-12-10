@@ -1,0 +1,15 @@
+[
+  {
+    "type": "bars",
+    "title": "Aumento de personas impactadas entre el SitRep 133 y el SitRep 135, por provincia",
+    "source": "SNGR, SitRep n.º 133 (08/12/2026, 16:30) y n.º 135 (09/12/2026, 17:00), sección 4; diferencias: cálculo propio",
+    "unit": "personas",
+    "after": "El Niño: 55 fallecidos",
+    "data": [
+      { "label": "Esmeraldas", "value": 10977, "display": "+10.977" },
+      { "label": "Manabí", "value": 1217, "display": "+1.217" },
+      { "label": "Guayas", "value": 480, "display": "+480" },
+      { "label": "Los Ríos", "value": 309, "display": "+309" }
+    ]
+  }
+]
