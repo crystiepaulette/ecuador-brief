@@ -1,0 +1,14 @@
+[
+  {
+    "type": "columns",
+    "title": "¿Cuánto no cubriría el aporte sobre los décimos?",
+    "source": "IESS, cifras de Nataly Morillo ante la Asamblea (9/12/2026), vía Primicias. Costo de las pensiones 13.ª y 14.ª menos recaudación estimada; cálculo propio.",
+    "unit": "millones de USD",
+    "after": "Ley de alivio: protesta en Quito",
+    "data": [
+      { "label": "2027", "value": 224, "display": "224 (1.026 − 802)" },
+      { "label": "2028", "value": 285, "display": "285 (1.130 − 845)" },
+      { "label": "2029", "value": 403, "display": "403 (1.291 − 888)" }
+    ]
+  }
+]
