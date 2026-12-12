@@ -1,0 +1,31 @@
+[
+  {
+    "type": "bars",
+    "title": "Principales exportaciones de Ecuador, enero–octubre de 2026",
+    "source": "Banco Central del Ecuador, vía El Universo (11/12/2026). Valores nominales, enero–octubre de 2026.",
+    "unit": "millones de USD",
+    "after": "Exportaciones récord hasta octubre",
+    "data": [
+      {
+        "label": "Camarón",
+        "value": 8241.9,
+        "display": "8.241,9"
+      },
+      {
+        "label": "Petróleo crudo",
+        "value": 7691.6,
+        "display": "7.691,6"
+      },
+      {
+        "label": "Productos mineros",
+        "value": 4253.9,
+        "display": "4.253,9"
+      },
+      {
+        "label": "Banano y plátano",
+        "value": 3887.6,
+        "display": "3.887,6"
+      }
+    ]
+  }
+]
