@@ -1,0 +1,55 @@
+[
+  {
+    "type": "bars",
+    "title": "Personas impactadas por las lluvias, por provincia",
+    "source": "SNGR, SitRep n.º 141, corte 12/12/2026, 15:30",
+    "unit": "personas",
+    "after": "Personas impactadas por las lluvias",
+    "data": [
+      {
+        "label": "Los Ríos",
+        "value": 53737,
+        "display": "53.737"
+      },
+      {
+        "label": "Guayas",
+        "value": 52366,
+        "display": "52.366"
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 48768,
+        "display": "48.768"
+      },
+      {
+        "label": "Manabí",
+        "value": 27572,
+        "display": "27.572"
+      }
+    ]
+  },
+  {
+    "type": "columns",
+    "title": "Casos de dengue por año (2026 hasta el 5 de diciembre)",
+    "source": "MSP, vía Primicias/EFE, 12/12/2026",
+    "unit": "casos",
+    "after": "Casos de dengue por año",
+    "data": [
+      {
+        "label": "2024",
+        "value": 61810,
+        "display": "61.810"
+      },
+      {
+        "label": "2025",
+        "value": 37840,
+        "display": "37.840"
+      },
+      {
+        "label": "2026*",
+        "value": 54363,
+        "display": "54.363"
+      }
+    ]
+  }
+]
