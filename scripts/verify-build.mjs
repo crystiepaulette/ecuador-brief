@@ -141,12 +141,27 @@ function assertChart(article, chart, index, date, placedByMarker) {
   const needle = fold(chart.after);
   const hits = headings(article);
   const headingIndex = hits.findIndex((hit) => hit.text.startsWith(needle));
-  if (headingIndex === -1) fail(`${where} no encontró el encabezado «${chart.after}».`);
-  const heading = hits[headingIndex];
-  const next = hits.slice(headingIndex + 1).find((hit) => hit.level <= heading.level);
-  const afterHeading = figure.start > heading.start;
-  const beforeNext = next ? figure.start < next.start : true;
-  if (!afterHeading || !beforeNext) {
+  if (headingIndex !== -1) {
+    const heading = hits[headingIndex];
+    const next = hits.slice(headingIndex + 1).find((hit) => hit.level <= heading.level);
+    const afterHeading = figure.start > heading.start;
+    const beforeNext = next ? figure.start < next.start : true;
+    if (!afterHeading || !beforeNext) {
+      fail(`${where} no quedó después del encabezado «${chart.after}».`);
+    }
+    return figure;
+  }
+  let caption = null;
+  for (const match of article.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)) {
+    if (!fold(match[1] ?? '').startsWith(needle)) continue;
+    caption = { end: (match.index ?? 0) + match[0].length };
+    break;
+  }
+  if (!caption) fail(`${where} no encontró el encabezado «${chart.after}».`);
+  const nextHeading = hits.find((hit) => hit.start > caption.end);
+  const afterCaption = figure.start >= caption.end;
+  const beforeNext = nextHeading ? figure.start < nextHeading.start : true;
+  if (!afterCaption || !beforeNext) {
     fail(`${where} no quedó después del encabezado «${chart.after}».`);
   }
   return figure;

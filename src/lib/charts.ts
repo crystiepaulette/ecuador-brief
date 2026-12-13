@@ -132,10 +132,16 @@ function sectionEnd(html: string, prefix: string): number | null {
     hits.push({ level: Number(match[1]), text: fold(match[2] ?? ''), start: match.index ?? 0 });
   }
   const index = hits.findIndex((hit) => hit.text.startsWith(needle));
-  if (index === -1) return null;
-  const level = hits[index]!.level;
-  const next = hits.slice(index + 1).find((hit) => hit.level <= level);
-  return next ? next.start : html.length;
+  if (index !== -1) {
+    const level = hits[index]!.level;
+    const next = hits.slice(index + 1).find((hit) => hit.level <= level);
+    return next ? next.start : html.length;
+  }
+  // A caption written as a bold paragraph, not a heading, still names where the chart belongs.
+  for (const match of html.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)) {
+    if (fold(match[1] ?? '').startsWith(needle)) return (match.index ?? 0) + match[0].length;
+  }
+  return null;
 }
 
 function renderTable(chart: Chart): string {

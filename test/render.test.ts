@@ -181,6 +181,45 @@ Otra.
     expect(rain).toBeLessThan(after.html.indexOf('>Energia<'));
     expect(after.html).toContain('chart-columns');
 
+    const captions = renderEdition(
+      `Fecha
+
+## Clima
+
+**Personas impactadas por las lluvias, por provincia.**
+Las cuatro provincias.
+
+**Casos de dengue por año.**
+2026 es parcial.
+
+## Economia
+
+Otra.
+`,
+      [
+        {
+          type: 'bars',
+          title: 'Lluvias',
+          source: 'SNGR',
+          after: 'Personas impactadas por las lluvias',
+          data: [{ label: 'Guayas', value: 1 }],
+        },
+        {
+          type: 'columns',
+          title: 'Dengue',
+          source: 'MSP',
+          after: 'Casos de dengue por año',
+          data: [{ label: '2024', value: 2 }],
+        },
+      ],
+    );
+    const rains = captions.html.indexOf('Lluvias');
+    const dengue = captions.html.indexOf('Dengue');
+    expect(captions.html.indexOf('Las cuatro provincias.')).toBeLessThan(rains);
+    expect(rains).toBeLessThan(captions.html.indexOf('Casos de dengue'));
+    expect(captions.html.indexOf('2026 es parcial.')).toBeLessThan(dengue);
+    expect(dengue).toBeLessThan(captions.html.indexOf('>Economia<'));
+
     const tail = renderEdition(
       `Fecha
 
