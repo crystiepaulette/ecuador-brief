@@ -1,0 +1,43 @@
+[
+  {
+    "type": "bars",
+    "title": "Fallecidos por las lluvias de El Niño, por provincia",
+    "source": "SNGR, SitRep n.º 143, corte 13/12/2026, 15:30",
+    "unit": "personas",
+    "after": "Fallecidos por las lluvias",
+    "data": [
+      {
+        "label": "Guayas",
+        "value": 13
+      },
+      {
+        "label": "Manabí",
+        "value": 11
+      },
+      {
+        "label": "Los Ríos",
+        "value": 7
+      },
+      {
+        "label": "Santa Elena",
+        "value": 6
+      },
+      {
+        "label": "Santo Domingo",
+        "value": 5
+      },
+      {
+        "label": "El Oro",
+        "value": 4
+      },
+      {
+        "label": "Azuay",
+        "value": 4
+      },
+      {
+        "label": "Otras 7 provincias",
+        "value": 13
+      }
+    ]
+  }
+]
