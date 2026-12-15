@@ -1,0 +1,76 @@
+[
+  {
+    "type": "line",
+    "title": "Inflación anual en Ecuador, noviembre 2025 – noviembre 2026",
+    "source": "INEC, Boletín técnico IPC n.º 11-2026, tabla 1",
+    "unit": "%",
+    "after": "Inflación anual en Ecuador",
+    "data": [
+      {
+        "label": "nov-25",
+        "value": 1.05,
+        "display": "1,05 %"
+      },
+      {
+        "label": "dic-25",
+        "value": 1.91,
+        "display": "1,91 %"
+      },
+      {
+        "label": "ene-26",
+        "value": 2.44,
+        "display": "2,44 %"
+      },
+      {
+        "label": "feb-26",
+        "value": 2.56,
+        "display": "2,56 %"
+      },
+      {
+        "label": "mar-26",
+        "value": 2.33,
+        "display": "2,33 %"
+      },
+      {
+        "label": "abr-26",
+        "value": 2.6,
+        "display": "2,60 %"
+      },
+      {
+        "label": "may-26",
+        "value": 0.92,
+        "display": "0,92 %"
+      },
+      {
+        "label": "jun-26",
+        "value": 1.65,
+        "display": "1,65 %"
+      },
+      {
+        "label": "jul-26",
+        "value": 1.39,
+        "display": "1,39 %"
+      },
+      {
+        "label": "ago-26",
+        "value": 1.12,
+        "display": "1,12 %"
+      },
+      {
+        "label": "sep-26",
+        "value": 1.34,
+        "display": "1,34 %"
+      },
+      {
+        "label": "oct-26",
+        "value": 1.39,
+        "display": "1,39 %"
+      },
+      {
+        "label": "nov-26",
+        "value": 2,
+        "display": "2,00 %"
+      }
+    ]
+  }
+]
