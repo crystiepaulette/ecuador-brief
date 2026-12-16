@@ -43,10 +43,12 @@ describe('archivos estáticos', () => {
     expect(manifest.theme_color).toBe('#141414');
     for (const icon of manifest.icons) {
       expect(icon.src.startsWith('/ecuador-brief/')).toBe(true);
-      expect(existsSync(icon.src.replace('/ecuador-brief/', 'public/'))).toBe(true);
+      const file = icon.src.replace('/ecuador-brief/', 'public/').split('?')[0];
+      expect(existsSync(file)).toBe(true);
     }
     const worker = readFileSync('public/sw.js', 'utf8');
     expect(worker).toContain('/ecuador-brief');
+    expect(worker).toContain('ecuador-brief-v2');
     expect(worker).toContain('networkFirstResponse');
     expect(worker).toMatch(/Network-first/);
     const workflow = readFileSync('.github/workflows/pages.yml', 'utf8');
@@ -67,8 +69,14 @@ describe('archivos estáticos', () => {
       const actual = pngSize(readFileSync(file));
       expect(actual).toEqual({ width: size, height: size });
     }
-    expect(readFileSync('public/favicon.svg', 'utf8')).toContain('#C8102E');
-    expect(readFileSync('design/icon.svg', 'utf8')).toContain('#C8102E');
+    const mark = readFileSync('public/favicon.svg', 'utf8');
+    expect(mark).toContain('#C8102E');
+    expect(mark).toContain('#111111');
+    expect(mark).toContain('#F6F3EE');
+    expect(readFileSync('design/icon.svg', 'utf8')).toBe(mark);
+    const paper = [246, 243, 238];
+    const ink = [17, 17, 17];
+    const accent = [200, 16, 46];
     for (const file of ['public/icons/icon-512.png', 'public/icons/icon-maskable-512.png']) {
       const { data, info } = await sharp(file).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
       const pixel = (x: number, y: number) => {
@@ -78,10 +86,25 @@ describe('archivos estáticos', () => {
       const near = (got: number[] | undefined, rgb: number[], tolerance = 12) =>
         Boolean(got && got.slice(0, 3).every((value, index) => Math.abs(value - rgb[index]!) <= tolerance) && (got[3] ?? 0) > 250);
       for (const corner of [pixel(0, 0), pixel(info.width - 1, 0), pixel(0, info.height - 1), pixel(info.width - 1, info.height - 1)]) {
-        expect(near(corner, [17, 17, 17])).toBe(true);
+        expect(near(corner, paper)).toBe(true);
       }
-      expect(near(pixel(Math.floor(info.width / 2), Math.floor(info.height / 2)), [200, 16, 46])).toBe(true);
+      let sawInk = false;
+      let sawAccent = false;
+      for (let y = 0; y < info.height; y += 2) {
+        for (let x = 0; x < info.width; x += 2) {
+          const sample = pixel(x, y);
+          if (near(sample, ink, 18)) sawInk = true;
+          if (near(sample, accent, 18)) sawAccent = true;
+        }
+      }
+      expect(sawInk).toBe(true);
+      expect(sawAccent).toBe(true);
     }
+    const og = pngSize(readFileSync('public/og.png'));
+    expect(og).toEqual({ width: 1200, height: 630 });
+    const ogCorner = await sharp('public/og.png').extract({ left: 0, top: 0, width: 1, height: 1 }).raw().toBuffer();
+    expect([ogCorner[0], ogCorner[1], ogCorner[2]]).toEqual(paper);
+    expect(existsSync('public/favicon.ico')).toBe(true);
   });
 
   it('mantiene el acento rojo con contraste suficiente', () => {

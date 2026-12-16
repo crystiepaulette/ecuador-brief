@@ -1,6 +1,6 @@
 /* Network-first for HTML, JSON and the manifest so a new edition shows up.
    Cache-first for icons, CSS, fonts and scripts. Visited documents stay readable offline. */
-const CACHE = 'ecuador-brief-v1';
+const CACHE = 'ecuador-brief-v2';
 const SCOPE_PATH = '/ecuador-brief';
 
 self.addEventListener('install', () => {
@@ -8,7 +8,13 @@ self.addEventListener('install', () => {
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(
+    (async () => {
+      const keys = await caches.keys();
+      await Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)));
+      await self.clients.claim();
+    })(),
+  );
 });
 
 function inScope(pathname) {
