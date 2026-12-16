@@ -1,0 +1,36 @@
+[
+  {
+    "type": "bars",
+    "title": "Tipos de eventos adversos por lluvias desde el 29 de agosto de 2026",
+    "source": "SNGR, SitRep n.º 147 (corte 15/12/2026, 15:30)",
+    "unit": "% del total de eventos",
+    "after": "El Niño: el Gobierno",
+    "data": [
+      {
+        "label": "Inundación",
+        "value": 59.56,
+        "display": "59,56 %"
+      },
+      {
+        "label": "Deslizamiento",
+        "value": 17.9,
+        "display": "17,90 %"
+      },
+      {
+        "label": "Lluvias intensas",
+        "value": 6.23,
+        "display": "6,23 %"
+      },
+      {
+        "label": "Erosión hídrica",
+        "value": 4.41,
+        "display": "4,41 %"
+      },
+      {
+        "label": "Vendaval",
+        "value": 3.48,
+        "display": "3,48 %"
+      }
+    ]
+  }
+]
