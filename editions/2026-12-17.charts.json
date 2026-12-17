@@ -1,0 +1,26 @@
+[
+  {
+    "type": "columns",
+    "title": "Recaudación proyectada por aportes al IESS sobre los décimos",
+    "source": "Proyecciones oficiales citadas por La República (16/12/2026)",
+    "unit": "millones de USD",
+    "after": "La ley de alivio por El Niño pasa",
+    "data": [
+      {
+        "label": "2027",
+        "value": 802,
+        "display": "USD 802 millones"
+      },
+      {
+        "label": "2028",
+        "value": 845,
+        "display": "USD 845 millones"
+      },
+      {
+        "label": "2029",
+        "value": 888,
+        "display": "USD 888 millones"
+      }
+    ]
+  }
+]
