@@ -1,0 +1,51 @@
+[
+  {
+    "type": "bars",
+    "title": "Personas impactadas por El Niño en las ocho provincias más afectadas",
+    "source": "SNGR, SitRep n.º 151 (29 ago – 17 dic 2026, 15:30 UTC−5). Cifras provisionales.",
+    "unit": "personas",
+    "after": "El Niño: clases virtuales siguen",
+    "data": [
+      {
+        "label": "Guayas",
+        "value": 67545,
+        "display": "67.545"
+      },
+      {
+        "label": "Los Ríos",
+        "value": 61453,
+        "display": "61.453"
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 51992,
+        "display": "51.992"
+      },
+      {
+        "label": "Manabí",
+        "value": 35625,
+        "display": "35.625"
+      },
+      {
+        "label": "El Oro",
+        "value": 18695,
+        "display": "18.695"
+      },
+      {
+        "label": "Galápagos",
+        "value": 8442,
+        "display": "8.442"
+      },
+      {
+        "label": "Santa Elena",
+        "value": 8145,
+        "display": "8.145"
+      },
+      {
+        "label": "Bolívar",
+        "value": 4716,
+        "display": "4.716"
+      }
+    ]
+  }
+]
