@@ -1,0 +1,70 @@
+[
+  {
+    "type": "bars",
+    "title": "Ríos y esteros desbordados por El Niño según provincia",
+    "source": "SNGR (corte 18 dic 2026, 19:00 UTC−5), citado por Teleamazonas. Total: 39 desbordamientos en 8 provincias.",
+    "unit": "ríos y esteros",
+    "after": "El Niño: San Vicente",
+    "data": [
+      {
+        "label": "Manabí",
+        "value": 13
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 7
+      },
+      {
+        "label": "Guayas",
+        "value": 6
+      },
+      {
+        "label": "Santa Elena",
+        "value": 6
+      },
+      {
+        "label": "Otras 4 provincias (Pichincha, Azuay, Los Ríos y El Oro)",
+        "value": 7
+      }
+    ]
+  },
+  {
+    "type": "bars",
+    "title": "Votos de los consejeros electos del CPCCS (listas de mujeres y hombres)",
+    "source": "CNE, proclamación oficial del 18 dic 2026. Excluye lista de pueblos y nacionalidades (Martha Toapanta: 5.291.045 votos).",
+    "unit": "votos",
+    "after": "El CNE proclama",
+    "data": [
+      {
+        "label": "Darko Espín (Hombres)",
+        "value": 799474,
+        "display": "799.474"
+      },
+      {
+        "label": "Abigail Padilla (Mujeres)",
+        "value": 746822,
+        "display": "746.822"
+      },
+      {
+        "label": "Michelle Garzón (Mujeres)",
+        "value": 726463,
+        "display": "726.463"
+      },
+      {
+        "label": "Isabela Barreiro (Mujeres)",
+        "value": 716025,
+        "display": "716.025"
+      },
+      {
+        "label": "Cristian León Ortiz (Hombres)",
+        "value": 599027,
+        "display": "599.027"
+      },
+      {
+        "label": "Ramiro Rivera Molina (Hombres)",
+        "value": 571404,
+        "display": "571.404"
+      }
+    ]
+  }
+]
