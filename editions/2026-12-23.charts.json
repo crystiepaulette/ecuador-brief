@@ -1,0 +1,55 @@
+[
+  {
+    "type": "bars",
+    "title": "Personas impactadas por El Niño en las cuatro provincias más golpeadas",
+    "source": "SNGR, SitRep n.º 161 (29 ago – 22 dic 2026, 15:02 UTC−5)",
+    "unit": "personas",
+    "after": "El Niño: los fallecidos suben a 88",
+    "data": [
+      {
+        "label": "Los Ríos",
+        "value": 111337,
+        "display": "111.337"
+      },
+      {
+        "label": "Guayas",
+        "value": 72295,
+        "display": "72.295"
+      },
+      {
+        "label": "Manabí",
+        "value": 65222,
+        "display": "65.222"
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 52026,
+        "display": "52.026"
+      }
+    ]
+  },
+  {
+    "type": "columns",
+    "title": "Distribución de los USD 616,8 millones transferidos a los GAD",
+    "source": "Ministerio de Desarrollo Económico y Productivo, vía Primicias y Ecuavisa (21–22 dic 2026)",
+    "unit": "millones de USD",
+    "after": "El Gobierno transfiere USD 616,8 millones",
+    "data": [
+      {
+        "label": "Municipios",
+        "value": 428.2,
+        "display": "USD 428,2 M"
+      },
+      {
+        "label": "Consejos provinciales",
+        "value": 171.2,
+        "display": "USD 171,2 M"
+      },
+      {
+        "label": "Juntas parroquiales",
+        "value": 17.4,
+        "display": "USD 17,4 M"
+      }
+    ]
+  }
+]
