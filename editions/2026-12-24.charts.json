@@ -1,0 +1,55 @@
+[
+  {
+    "type": "columns",
+    "title": "Recaudación prevista por el aporte al IESS sobre los décimos (2027–2029)",
+    "source": "El Universo (23 dic 2026), con base en las proyecciones del proyecto de ley aprobado",
+    "unit": "millones de USD",
+    "after": "La Asamblea aprueba con 78 votos la ley de alivio",
+    "data": [
+      {
+        "label": "2027",
+        "value": 802,
+        "display": "USD 802 M"
+      },
+      {
+        "label": "2028",
+        "value": 845,
+        "display": "USD 845 M"
+      },
+      {
+        "label": "2029",
+        "value": 888,
+        "display": "USD 888 M"
+      }
+    ]
+  },
+  {
+    "type": "bars",
+    "title": "Personas damnificadas por El Niño en las cuatro provincias más impactadas",
+    "source": "SNGR, SitRep n.º 162 (29 ago – 23 dic 2026, 10:25 UTC−5)",
+    "unit": "personas damnificadas",
+    "after": "El Niño: suben a 180.146 los damnificados",
+    "data": [
+      {
+        "label": "Los Ríos",
+        "value": 77287,
+        "display": "77.287"
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 34778,
+        "display": "34.778"
+      },
+      {
+        "label": "Manabí",
+        "value": 22104,
+        "display": "22.104"
+      },
+      {
+        "label": "Guayas",
+        "value": 19406,
+        "display": "19.406"
+      }
+    ]
+  }
+]
