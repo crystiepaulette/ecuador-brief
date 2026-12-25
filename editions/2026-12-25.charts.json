@@ -1,0 +1,41 @@
+[
+  {
+    "type": "bars",
+    "title": "Personas impactadas por El Niño en las 6 provincias más afectadas (29 ago – 24 dic 2026)",
+    "source": "SNGR, SitRep n.º 165 (corte 24 dic 2026, 15:07 UTC−5)",
+    "unit": "personas",
+    "after": "El Niño: suben a 89 los fallecidos",
+    "data": [
+      {
+        "label": "Los Ríos",
+        "value": 117721,
+        "display": "117.721"
+      },
+      {
+        "label": "Guayas",
+        "value": 78608,
+        "display": "78.608"
+      },
+      {
+        "label": "Manabí",
+        "value": 66664,
+        "display": "66.664"
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 52029,
+        "display": "52.029"
+      },
+      {
+        "label": "El Oro",
+        "value": 20069,
+        "display": "20.069"
+      },
+      {
+        "label": "Santa Elena",
+        "value": 12198,
+        "display": "12.198"
+      }
+    ]
+  }
+]
