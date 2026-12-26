@@ -1,0 +1,65 @@
+[
+  {
+    "type": "bars",
+    "title": "PIB del III trimestre de 2026: variación interanual por componente del gasto (%)",
+    "source": "Banco Central del Ecuador, Cuentas Nacionales Trimestrales (boletín del 24 dic 2026)",
+    "unit": "%",
+    "after": "La economía ecuatoriana creció 5,3 %",
+    "data": [
+      {
+        "label": "Exportaciones",
+        "value": 19.6,
+        "display": "+19,6 %"
+      },
+      {
+        "label": "Importaciones",
+        "value": 5.8,
+        "display": "+5,8 %"
+      },
+      {
+        "label": "PIB total",
+        "value": 5.3,
+        "display": "+5,3 %"
+      },
+      {
+        "label": "Inversión (FBKF)",
+        "value": 4.8,
+        "display": "+4,8 %"
+      },
+      {
+        "label": "Consumo de hogares",
+        "value": 1.4,
+        "display": "+1,4 %"
+      }
+    ]
+  },
+  {
+    "type": "bars",
+    "title": "Principales industrias que impulsaron el PIB del III trimestre de 2026 (% interanual)",
+    "source": "Banco Central del Ecuador, Cuentas Nacionales Trimestrales (boletín del 24 dic 2026)",
+    "unit": "%",
+    "after": "La economía ecuatoriana creció 5,3 %",
+    "data": [
+      {
+        "label": "Petróleo y minas",
+        "value": 18.8,
+        "display": "+18,8 % (+1,2 p.p.)"
+      },
+      {
+        "label": "Agricultura, ganadería y silvicultura",
+        "value": 11.3,
+        "display": "+11,3 % (+0,9 p.p.)"
+      },
+      {
+        "label": "Manufactura de alimentos",
+        "value": 11.1,
+        "display": "+11,1 % (+0,8 p.p.)"
+      },
+      {
+        "label": "PIB total",
+        "value": 5.3,
+        "display": "+5,3 %"
+      }
+    ]
+  }
+]
