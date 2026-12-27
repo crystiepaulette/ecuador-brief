@@ -1,0 +1,31 @@
+[
+  {
+    "type": "bars",
+    "title": "Fallecidos por El Niño según provincia (29 ago – 26 dic 2026)",
+    "source": "Primicias con base en la SNGR, 26 dic 2026",
+    "unit": "personas",
+    "after": "El Niño: el balance oficial",
+    "data": [
+      {
+        "label": "Manabí",
+        "value": 34
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 17
+      },
+      {
+        "label": "Guayas",
+        "value": 14
+      },
+      {
+        "label": "Los Ríos",
+        "value": 8
+      },
+      {
+        "label": "Santa Elena",
+        "value": 6
+      }
+    ]
+  }
+]
