@@ -1,0 +1,28 @@
+[
+  {
+    "type": "bars",
+    "title": "Paquete de CAF para la emergencia por El Niño, por componente",
+    "source": "CAF, según El Universo (26 dic 2026) y Primicias (27 dic 2026)",
+    "unit": "millones de USD",
+    "after": "CAF anuncia USD 185 millones",
+    "data": [
+      {
+        "label": "Línea contingente: tramo de diciembre de 2026",
+        "value": 50
+      },
+      {
+        "label": "Línea contingente: tramo de inicios de enero de 2027",
+        "value": 50
+      },
+      {
+        "label": "Libre disponibilidad (prevista a fines de diciembre)",
+        "value": 85
+      },
+      {
+        "label": "Ayuda humanitaria no reembolsable",
+        "value": 0.3,
+        "display": "0,3"
+      }
+    ]
+  }
+]
