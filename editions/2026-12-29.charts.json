@@ -1,0 +1,46 @@
+[
+  {
+    "type": "columns",
+    "title": "Muertes violentas en Ecuador, enero–noviembre",
+    "source": "Primicias con datos del Ministerio del Interior, 28 dic 2026",
+    "unit": "muertes",
+    "after": "Los toques de queda vaciaron",
+    "data": [
+      {
+        "label": "2025",
+        "value": 8480,
+        "display": "8.480"
+      },
+      {
+        "label": "2026",
+        "value": 7548,
+        "display": "7.548"
+      }
+    ]
+  },
+  {
+    "type": "bars",
+    "title": "De cada 100 homicidios en zonas con toque de queda (2026)",
+    "source": "Primicias con datos del Ministerio del Interior y decretos ejecutivos, 28 dic 2026 (cifras redondeadas)",
+    "unit": "homicidios",
+    "after": "Los toques de queda vaciaron",
+    "data": [
+      {
+        "label": "Antes: en la franja restringida",
+        "value": 19
+      },
+      {
+        "label": "Antes: resto del día",
+        "value": 81
+      },
+      {
+        "label": "Con la medida: en la franja restringida",
+        "value": 4
+      },
+      {
+        "label": "Con la medida: resto del día",
+        "value": 82
+      }
+    ]
+  }
+]
