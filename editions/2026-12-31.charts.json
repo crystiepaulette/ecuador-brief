@@ -1,0 +1,26 @@
+[
+  {
+    "type": "columns",
+    "title": "Despacho diario programado desde El Beaterio, 28–31 de diciembre de 2026",
+    "source": "Petroecuador, boletín 120 (29 dic 2026), vía El Comercio",
+    "unit": "galones por día",
+    "after": "Tercer día de filas",
+    "data": [
+      {
+        "label": "Gasolina Extra",
+        "value": 920000,
+        "display": "920.000"
+      },
+      {
+        "label": "Diésel Premium",
+        "value": 770000,
+        "display": "770.000"
+      },
+      {
+        "label": "Súper Premium",
+        "value": 100000,
+        "display": "100.000"
+      }
+    ]
+  }
+]
