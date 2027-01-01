@@ -1,0 +1,31 @@
+[
+  {
+    "type": "bars",
+    "title": "Personas afectadas por las lluvias de El Niño: las cuatro provincias con más afectados (29 ago – 31 dic 2026)",
+    "source": "SNGR, balance con corte al 31 de diciembre de 2026, citado por El Comercio",
+    "unit": "personas",
+    "after": "El Niño cierra 2026",
+    "data": [
+      {
+        "label": "Los Ríos",
+        "value": 123536,
+        "display": "123.536"
+      },
+      {
+        "label": "Guayas",
+        "value": 82426,
+        "display": "82.426"
+      },
+      {
+        "label": "Manabí",
+        "value": 73750,
+        "display": "73.750"
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 60383,
+        "display": "60.383"
+      }
+    ]
+  }
+]
