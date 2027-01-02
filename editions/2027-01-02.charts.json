@@ -1,0 +1,31 @@
+[
+  {
+    "type": "bars",
+    "title": "Fallecidos por El Niño según provincia (acumulado desde el 29 de agosto de 2026)",
+    "source": "SNGR, vía El Comercio (1 ene 2027); «Resto del país» es cálculo propio (114 − 79)",
+    "unit": "personas",
+    "after": "El Niño suma 114",
+    "data": [
+      {
+        "label": "Manabí",
+        "value": 34
+      },
+      {
+        "label": "Esmeraldas",
+        "value": 22
+      },
+      {
+        "label": "Guayas",
+        "value": 15
+      },
+      {
+        "label": "Los Ríos",
+        "value": 8
+      },
+      {
+        "label": "Resto del país (cálculo propio)",
+        "value": 35
+      }
+    ]
+  }
+]
